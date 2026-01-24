@@ -8,10 +8,6 @@ World of Sports is a frontend web project that provides simple and informative d
 - Informative content including rules and tournaments
 - Responsive layout
 
-## Technologies Used
-- HTML5
-- CSS3
-
 ## Live Demo
 🔗 https://karinabalki.github.io/Sports_World/
 
@@ -19,5 +15,5 @@ World of Sports is a frontend web project that provides simple and informative d
 This project was developed to practice frontend web development skills and improve UI design.
 
 ## Author
-Karin Balki
+Karina Balki
 
